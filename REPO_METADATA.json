@@ -1,0 +1,12 @@
+{
+  "name": "personal-loan-education-map",
+  "description": "Personal loan structure, documents, eligibility context, and payment modeling from Loans Plainly.",
+  "aboutUrl": "https://www.loansplainly.com",
+  "topics": [
+    "personal-loans",
+    "loan-education",
+    "loan-documents",
+    "apr",
+    "loansplainly"
+  ]
+}

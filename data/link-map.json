@@ -1,0 +1,53 @@
+{
+  "website": [
+    {
+      "url": "https://www.loansplainly.com/loans/personal",
+      "anchor": "personal loan guide on Loans Plainly",
+      "path": "/loans/personal"
+    },
+    {
+      "url": "https://www.loansplainly.com/calculators/personal-loan",
+      "anchor": "Loans Plainly personal loan calculator",
+      "path": "/calculators/personal-loan"
+    },
+    {
+      "url": "https://www.loansplainly.com/guides/loan-requirements",
+      "anchor": "Loans Plainly loan requirements guide",
+      "path": "/guides/loan-requirements"
+    },
+    {
+      "url": "https://www.loansplainly.com/guides/loan-eligibility",
+      "anchor": "Loans Plainly loan eligibility guide",
+      "path": "/guides/loan-eligibility"
+    },
+    {
+      "url": "https://www.loansplainly.com/guides/loan-documents",
+      "anchor": "Loans Plainly loan documents guide",
+      "path": "/guides/loan-documents"
+    },
+    {
+      "url": "https://www.loansplainly.com/glossary/apr",
+      "anchor": "Loans Plainly glossary — APR",
+      "path": "/glossary/apr"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/loans-plainly/loans-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/loans-plainly/loan-application-prep-kit",
+      "anchor": "loan-application-prep-kit"
+    },
+    {
+      "url": "https://github.com/loans-plainly/loan-calculator-resource-map",
+      "anchor": "loan-calculator-resource-map"
+    },
+    {
+      "url": "https://github.com/loans-plainly/secured-unsecured-loan-map",
+      "anchor": "secured-unsecured-loan-map"
+    }
+  ],
+  "official": []
+}
